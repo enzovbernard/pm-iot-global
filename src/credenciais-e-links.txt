@@ -1,0 +1,10 @@
+DEVICE_CREDENTIAL Thinger.io: DataMonitor
+
+login thinger caso precise:
+conta: enzobernardini
+senha: EnzoRM563000@
+
+LINKS:
+
+link youtube:
+link repositório GitHub:
