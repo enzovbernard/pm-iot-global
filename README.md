@@ -62,7 +62,7 @@ A cada 3 segundos de forma assíncrona, o ESP32 transmite as telemetrias para o 
 ---
 
 ## Vídeo Youtube
-* **Link para o vídeo:** ****
+* **Link para o vídeo:** **https://youtu.be/3g4SkhVQWDg**
 
 ## Autoria e Identificação
 * **Integrantes:**
